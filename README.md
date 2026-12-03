@@ -4,7 +4,7 @@
 
 هر موضوع یک **چکیده** دارد؛ برای دیدن توضیح کامل روی چکیده کلیک کنید (▸). عنوان‌ها همیشه دیده می‌شوند، پس از فهرست عنوان‌های گیت‌هاب هم می‌توانید مستقیم به موضوع بپرید.
 
-[Preview](https://mohammadmahdiyan.github.io/Weblogs/)
+[Preview](https://ahmdsystany.github.io/Balochistan)
 ---
 
 # فارسی
@@ -1015,6 +1015,8 @@ Set `siteUrl` in `src/site.config.ts`. Generated: `sitemap.xml`, `robots.txt`, `
 Image missing → keep it beside `index.md` and use `./file`. New tag unstyled → register it in `directiveNames` and the component map. Empty iframe → the source blocks framing, use `:::source`. Invalid folder name / slug conflict → rename the folder (it is the URL). "no title found" → add a `# Title` line.
 
 </details>
-#   B a l o c h i s t a n  
- #   B a l o c h i s t a n  
+#   B a l o c h i s t a n 
+ 
+ #   B a l o c h i s t a n 
+ 
  
