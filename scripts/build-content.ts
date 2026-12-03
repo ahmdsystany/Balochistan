@@ -61,7 +61,7 @@ interface PreparedArticle {
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const generatedRoot = path.join(projectRoot, 'src', 'generated')
 const mediaCacheRoot = path.join(projectRoot, '.cache', 'media')
-const baseUrl = '/Weblogs/'
+const baseUrl = '/Balochistan/'
 function relativeFilePath(filePath: string): string {
   return path.relative(projectRoot, filePath).split(path.sep).join('/')
 }
