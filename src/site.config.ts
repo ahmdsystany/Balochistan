@@ -28,9 +28,9 @@ export interface SiteConfig {
 }
 
 const siteConfig: SiteConfig = {
-  siteName: 'وبلاگ اسلامی',
-  siteDescription: 'مقاله‌ها و یادداشت‌های آموزشی',
-  siteUrl: 'https://mohammadmahdiyan.github.io/Weblogs',
+  siteName: 'تاریخ بلوچستان',
+  siteDescription: 'مقاله‌ها برای تاریخ بلوچستان',
+  siteUrl: 'https://ahmdsystany.github.io/Balochistan',
   defaultFont: 'Vazirmatn',
   announcement: {
     enabled: false,
@@ -40,18 +40,18 @@ const siteConfig: SiteConfig = {
   },
   nav: [
     { label: 'خانه', href: '/' },
-    { label: 'کتاب‌ها', href: '/books' },
-    { label: 'رسانه‌ها', href: '/media' },
   ],
   footerLinks: [
     { label: 'خانه', href: '/' },
-    { label: 'کتاب‌ها', href: '/books' },
-    { label: 'رسانه‌ها', href: '/media' },
   ],
   social: [
     {
-      href: 'https://t.me/Rasoolallah_s_is_best',
-      label: 'تلگرام من',
+      href: 'https://t.me/sanjrani_rand',
+      label: 'کانال تلگرام',
+    },
+    {
+      href: 'https://www.instagram.com/baloch._sistan?dmpr=ZHhpMXRuZGRnZ3kx',
+      label: 'اینستگرام',
     },
   ],
   sidebarCards: [],
@@ -65,7 +65,7 @@ const siteConfig: SiteConfig = {
   ],
   embedPoster: true,
   profile: {
-    name: 'وبلاگ اسلامی',
+    name: 'تاریخ بلوچستان',
     avatar: 'profile.jpg',
   },
   story: {
