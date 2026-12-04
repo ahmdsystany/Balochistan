@@ -77,10 +77,19 @@ interface LinkReplacement {
 const MARKDOWN_LINK_PROCESSOR = unified().use(remarkParse).use(remarkDirective)
 const SECTION_ROOT = /^\/(media|books)(?:\/|$)/
 
+async function readDirectory(directory: string) {
+  try {
+    return await readdir(directory, { withFileTypes: true })
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return []
+    throw error
+  }
+}
+
 async function walkMarkdown(directory: string): Promise<string[]> {
   const files: string[] = []
   async function walk(current: string): Promise<void> {
-    const entries = await readdir(current, { withFileTypes: true })
+    const entries = await readDirectory(current)
     for (const entry of entries) {
       if (entry.isDirectory()) {
         if (entry.name !== 'story') await walk(path.join(current, entry.name))
@@ -102,7 +111,7 @@ async function walkMarkdown(directory: string): Promise<string[]> {
 async function collectDirectories(directory: string, collection: CollectionId): Promise<Set<string>> {
   const directories = new Set<string>()
   async function walk(current: string): Promise<void> {
-    const entries = await readdir(current, { withFileTypes: true })
+    const entries = await readDirectory(current)
     for (const entry of entries) {
       if (!entry.isDirectory() || entry.name === 'story' || entry.name === 'pages') continue
       const child = path.join(current, entry.name)
